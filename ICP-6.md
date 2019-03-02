@@ -1,4 +1,4 @@
-Welcome to the ICP-6 wiki!
+
 Video
 https://youtu.be/A7y-DCSBqic
 

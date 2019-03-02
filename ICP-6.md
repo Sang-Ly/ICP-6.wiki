@@ -15,6 +15,7 @@ The Approach we took to complete this task (in class project 6) were following t
 
 ### Workflow
 We created and tested a in class demo that was given to us by our teacher before we started the integration. We made sure that we are able to integrate our Node Red with Arduino before we tested and transmit signal to the LED lights. After the successful demo testing and integration we begin to install all three lights. Afterward, we created a flow which would send signal to the LED lights.  
+<a href="http://tinypic.com?ref=20jmgkj" target="_blank"><img src="http://i65.tinypic.com/20jmgkj.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Circuit Diagram
 <a href="http://tinypic.com?ref=20gchtj" target="_blank"><img src="http://i65.tinypic.com/20gchtj.png" border="0" alt="Image and video hosting by TinyPic"></a>
